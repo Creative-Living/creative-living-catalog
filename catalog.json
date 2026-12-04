@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T14:50:09.445Z",
-    "build_version": "sync 81c7e6f",
+    "generated_at": "2026-12-04T17:37:34.757Z",
+    "build_version": "sync bf1fb70",
     "community": "community.creativeliving.world",
     "warnings_count": 24
   },
@@ -678,537 +678,625 @@
   "prompts": [
     {
       "id": 38784817,
-      "title": "The Untold Version",
+      "title": "Daily Prompt 1",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-1",
-      "day": 1
+      "day": 1,
+      "text": "What’s the version of your story you’ve never told anyone?"
     },
     {
       "id": 38784819,
-      "title": "The Decision You Got Right",
+      "title": "Daily Prompt 2",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-2",
-      "day": 2
+      "day": 2,
+      "text": "Think about a decision you made that you second-guessed but turned out to be right. What did you know then that you didn’t give yourself credit for?"
     },
     {
       "id": 38784821,
-      "title": "Your Useless Genius",
+      "title": "Daily Prompt 3",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-3",
-      "day": 3
+      "day": 3,
+      "text": "What’s something you’re unreasonably good at that has absolutely no market value? How did you get that way?"
     },
     {
       "id": 38784820,
-      "title": "Today, Through Your Senses",
+      "title": "Daily Prompt 4",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-4",
-      "day": 4
+      "day": 4,
+      "text": "Describe today using only sensory details. What did you smell? What did you hear? What was the temperature doing?"
     },
     {
       "id": 38784824,
-      "title": "The Moment You'd Already Changed",
+      "title": "Daily Prompt 5",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-5",
-      "day": 5
+      "day": 5,
+      "text": "Write about a moment when you changed your mind about something important. Don’t explain why you changed. Just describe the moment you noticed you’d already changed."
     },
     {
       "id": 38784825,
-      "title": "Writing For No One",
+      "title": "Daily Prompt 6",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-6",
-      "day": 6
+      "day": 6,
+      "text": "What would you write if you knew for certain no one would ever read it? Then what changes the moment you know someone will?"
     },
     {
       "id": 38784823,
-      "title": "Things You've Stopped Caring About",
+      "title": "Daily Prompt 7",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-7",
-      "day": 7
+      "day": 7,
+      "text": "What’s something you used to care deeply about that you don’t care about anymore? When did that shift happen? Did you notice at the time?"
     },
     {
       "id": 38784826,
-      "title": "Pretending Not To Know",
+      "title": "Daily Prompt 8",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-8",
-      "day": 8
+      "day": 8,
+      "text": "What are you pretending you don’t already know?"
     },
     {
       "id": 38784822,
-      "title": "Letting It Be Easy",
+      "title": "Daily Prompt 9",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-9",
-      "day": 9
+      "day": 9,
+      "text": "What do you make harder than it needs to be? What would happen if you let it be easy?"
     },
     {
       "id": 38897658,
-      "title": "Embarrassingly In Love",
+      "title": "Daily Prompt 10",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-10",
-      "day": 10
+      "day": 10,
+      "text": "What do you love enough to be a little embarrassing about?"
     },
     {
       "id": 38897675,
-      "title": "The Part You'd Keep",
+      "title": "Daily Prompt 11",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-11",
-      "day": 11
+      "day": 11,
+      "text": "Which part of your life would you keep exactly as it is?"
     },
     {
       "id": 38897676,
-      "title": "A Tiny Manifesto",
+      "title": "Daily Prompt 12",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-12",
-      "day": 12
+      "day": 12,
+      "text": "Write a tiny manifesto for something nobody takes seriously enough"
     },
     {
       "id": 38897677,
-      "title": "Overheard",
+      "title": "Daily Prompt 13",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-13",
-      "day": 13
+      "day": 13,
+      "text": "Borrow the first line of an overheard conversation and take it somewhere else"
     },
     {
       "id": 38897678,
-      "title": "The Question You're Waiting For",
+      "title": "Daily Prompt 14",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-14",
-      "day": 14
+      "day": 14,
+      "text": "What would you like to be asked about more often?"
     },
     {
       "id": 38897679,
-      "title": "Long After Dinner",
+      "title": "Daily Prompt 15",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-15",
-      "day": 15
+      "day": 15,
+      "text": "Which question would you enjoy discussing long after dinner was over?"
     },
     {
       "id": 38897680,
-      "title": "A Question For Tomorrow",
+      "title": "Daily Prompt 16",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-16",
-      "day": 16
+      "day": 16,
+      "text": "Leave yourself a question you’d like to wake up with tomorrow"
     },
     {
       "id": 38897681,
-      "title": "Two Feelings, One Page",
+      "title": "Daily Prompt 17",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-17",
-      "day": 17
+      "day": 17,
+      "text": "Give two contradictory feelings a line each"
     },
     {
       "id": 38897682,
-      "title": "Unpraised Beauty",
+      "title": "Daily Prompt 18",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-18",
-      "day": 18
+      "day": 18,
+      "text": "What do you find beautiful that you’ve never heard anyone praise?"
     },
     {
       "id": 38897683,
-      "title": "The Ordinary Work Of Ambition",
+      "title": "Daily Prompt 19",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-19",
-      "day": 19
+      "day": 19,
+      "text": "Which ambition still interests you when you picture the ordinary work involved?"
     },
     {
       "id": 38897684,
-      "title": "Let The Song Move You",
+      "title": "Daily Prompt 20",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-20",
-      "day": 20
+      "day": 20,
+      "text": "Listen to a favourite song and let one part of your body respond"
     },
     {
       "id": 38897704,
-      "title": "Learnt By Repetition",
+      "title": "Daily Prompt 21",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-21",
-      "day": 21
+      "day": 21,
+      "text": "What do you know through repetition that you couldn’t have learnt from advice?"
     },
     {
       "id": 38897706,
-      "title": "A Love Letter",
+      "title": "Daily Prompt 22",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-22",
-      "day": 22
+      "day": 22,
+      "text": "Write a love letter. Doesn’t have to be to a lover, or even a person."
     },
     {
       "id": 38897707,
-      "title": "The Last Surprise",
+      "title": "Daily Prompt 23",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-23",
-      "day": 23
+      "day": 23,
+      "text": "When did you last surprise yourself?"
     },
     {
       "id": 38897708,
-      "title": "The Smallest Detail",
+      "title": "Daily Prompt 24",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-24",
-      "day": 24
+      "day": 24,
+      "text": "What’s the smallest detail you remember from a very big day?"
     },
     {
       "id": 38897709,
-      "title": "Changed Without Announcing",
+      "title": "Daily Prompt 25",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-25",
-      "day": 25
+      "day": 25,
+      "text": "What have you changed your mind about without announcing it?"
     },
     {
       "id": 38897710,
-      "title": "The Place You Won't Name",
+      "title": "Daily Prompt 26",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-26",
-      "day": 26
+      "day": 26,
+      "text": "Write about a place you miss without naming it"
     },
     {
       "id": 38897711,
-      "title": "Five Stars For The Ordinary",
+      "title": "Daily Prompt 27",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-27",
-      "day": 27
+      "day": 27,
+      "text": "Give an ordinary pleasure the extravagant review it deserves"
     },
     {
       "id": 38897712,
-      "title": "Unreasonably, I Wish",
+      "title": "Daily Prompt 28",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-28",
-      "day": 28
+      "day": 28,
+      "text": "Finish this sentence without making yourself sound reasonable: “I wish we could…”"
     },
     {
       "id": 38897713,
-      "title": "A Small Act Of Care",
+      "title": "Daily Prompt 29",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-29",
-      "day": 29
+      "day": 29,
+      "text": "Which small act of care have you remembered for years?"
     },
     {
       "id": 38897714,
-      "title": "Yesterday, As A Novel",
+      "title": "Daily Prompt 30",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-30",
-      "day": 30
+      "day": 30,
+      "text": "Describe an ordinary moment from yesterday as though it belongs in a novel"
     },
     {
       "id": 38897715,
-      "title": "The Small Favour",
+      "title": "Daily Prompt 31",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-31",
-      "day": 31
+      "day": 31,
+      "text": "Tell the story of a small favour that became a surprisingly complicated operation"
     },
     {
       "id": 38897716,
-      "title": "The Unwritten Rule",
+      "title": "Daily Prompt 32",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-32",
-      "day": 32
+      "day": 32,
+      "text": "Explain an unwritten rule of a place you know through the moment you discovered it existed"
     },
     {
       "id": 38897717,
-      "title": "Two Kinds Of Lovely",
+      "title": "Daily Prompt 33",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-33",
-      "day": 33
+      "day": 33,
+      "text": "Write about a time you and someone else had completely different definitions of “a lovely day”"
     },
     {
       "id": 38897718,
-      "title": "What People Apologise For",
+      "title": "Daily Prompt 34",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-34",
-      "day": 34
+      "day": 34,
+      "text": "Describe a place through what people apologise for there"
     },
     {
       "id": 38897719,
-      "title": "The Object That Stayed",
+      "title": "Daily Prompt 35",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-35",
-      "day": 35
+      "day": 35,
+      "text": "Tell the story of an object that stayed in your life longer than the reason you acquired it"
     },
     {
       "id": 38897733,
-      "title": "When Everyone Stopped Trying",
+      "title": "Daily Prompt 36",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-36",
-      "day": 36
+      "day": 36,
+      "text": "Tell the story of a plan that became enjoyable only after everyone stopped trying"
     },
     {
       "id": 38897734,
-      "title": "What It's Worth",
+      "title": "Daily Prompt 37",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-37",
-      "day": 37
+      "day": 37,
+      "text": "Tell the story of a possession whose value you and someone else would calculate very differently"
     },
     {
       "id": 38897735,
-      "title": "The Photo Nobody Took",
+      "title": "Daily Prompt 38",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-38",
-      "day": 38
+      "day": 38,
+      "text": "Describe a photograph you wish existed of an ordinary moment nobody thought to document"
     },
     {
       "id": 38897736,
-      "title": "Once Impressive",
+      "title": "Daily Prompt 39",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-39",
-      "day": 39
+      "day": 39,
+      "text": "Write about something you used to find impressive"
     },
     {
       "id": 38897738,
-      "title": "The Good Guest",
+      "title": "Daily Prompt 40",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-40",
-      "day": 40
+      "day": 40,
+      "text": "What does being a good guest mean to you, and where did you learn it?"
     },
     {
       "id": 38897739,
-      "title": "Your Earlier Self Disagrees",
+      "title": "Daily Prompt 41",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-41",
-      "day": 41
+      "day": 41,
+      "text": "Write about a recent choice that an earlier version of you might reasonably disagree with"
     },
     {
       "id": 38897741,
-      "title": "Borrowed Delight",
+      "title": "Daily Prompt 42",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-42",
-      "day": 42
+      "day": 42,
+      "text": "When has another person’s delight made you reconsider something you’d dismissed?"
     },
     {
       "id": 38897742,
-      "title": "The Same Thing, Twice",
+      "title": "Daily Prompt 43",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-43",
-      "day": 43
+      "day": 43,
+      "text": "Recall a small disagreement that helped you understand how differently two people can experience the same thing."
     },
     {
       "id": 38897743,
-      "title": "A Footnote To Yourself",
+      "title": "Daily Prompt 44",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-44",
-      "day": 44
+      "day": 44,
+      "text": "If you could put a footnote beside one everyday gesture of yours, what would it explain?"
     },
     {
       "id": 38897744,
-      "title": "A Self Made Of Changed Minds",
+      "title": "Daily Prompt 45",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-45",
-      "day": 45
+      "day": 45,
+      "text": "Describe yourself using only things you’ve changed your mind about"
     },
     {
       "id": 38897746,
-      "title": "Let It Stay Difficult",
+      "title": "Daily Prompt 46",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-46",
-      "day": 46
+      "day": 46,
+      "text": "What do you hope stays difficult, even if someone invents an easier way?"
     },
     {
       "id": 38897747,
-      "title": "Do As I Say",
+      "title": "Daily Prompt 47",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-47",
-      "day": 47
+      "day": 47,
+      "text": "Where does your life contradict your advice?"
     },
     {
       "id": 38897748,
-      "title": "A Day Well Lived",
+      "title": "Daily Prompt 48",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-48",
-      "day": 48
+      "day": 48,
+      "text": "Take “productive” out of your vocabulary; describe a day you were pleased to have lived"
     },
     {
       "id": 38897749,
-      "title": "Unchosen, Now Loved",
+      "title": "Daily Prompt 49",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-49",
-      "day": 49
+      "day": 49,
+      "text": "Find something within sight that you didn’t choose but have grown fond of"
     },
     {
       "id": 38897751,
-      "title": "Not A Trait After All",
+      "title": "Daily Prompt 50",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-50",
-      "day": 50
+      "day": 50,
+      "text": "What have you mistaken for a personality trait that turned out to depend on the circumstances?"
     },
     {
       "id": 38897767,
-      "title": "The Room You Never Left",
+      "title": "Daily Prompt 51",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-51",
-      "day": 51
+      "day": 51,
+      "text": "Write about a room you have never been able to mentally move out of"
     },
     {
       "id": 38897768,
-      "title": "A Grudge Worth Keeping",
+      "title": "Daily Prompt 52",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-52",
-      "day": 52
+      "day": 52,
+      "text": "Confess a petty, completely irrational grudge you still secretly enjoy keeping"
     },
     {
       "id": 38897769,
-      "title": "The Life of a Stranger",
+      "title": "Daily Prompt 53",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-53",
-      "day": 53
+      "day": 53,
+      "text": "Describe a stranger you saw for ten seconds whose entire life you invented"
     },
     {
       "id": 38897770,
-      "title": "Delaying The Decision",
+      "title": "Daily Prompt 54",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-54",
-      "day": 54
+      "day": 54,
+      "text": "What are you currently pretending to be confused about just to delay deciding?"
     },
     {
       "id": 38897771,
-      "title": "In Defence Of Wasting Time",
+      "title": "Daily Prompt 55",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-55",
-      "day": 55
+      "day": 55,
+      "text": "Write a defense of something everyone around you considers a waste of time"
     },
     {
       "id": 38897772,
-      "title": "Worse On Purpose",
+      "title": "Daily Prompt 56",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-56",
-      "day": 56
+      "day": 56,
+      "text": "Name one thing people praise you for that you want to become worse at"
     },
     {
       "id": 38897773,
-      "title": "The Life You Almost Lived",
+      "title": "Daily Prompt 57",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-57",
-      "day": 57
+      "day": 57,
+      "text": "Describe the exact set up (clothes, vocabulary, or habits) of a life you almost lived"
     },
     {
       "id": 38897774,
-      "title": "From Your Notes App",
+      "title": "Daily Prompt 58",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-58",
-      "day": 58
+      "day": 58,
+      "text": "Find the most interesting Note in your Notes app and write about it"
     },
     {
       "id": 38897775,
-      "title": "Acknowledgements",
+      "title": "Daily Prompt 59",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-59",
-      "day": 59
+      "day": 59,
+      "text": "Write the acknowledgements page for a book you haven't written yet"
     },
     {
       "id": 38897776,
-      "title": "The Kindest Lie",
+      "title": "Daily Prompt 60",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-60",
-      "day": 60
+      "day": 60,
+      "text": "What is the kindest lie you've ever been told?"
     },
     {
       "id": 38897777,
-      "title": "Small, Petty, Life-Changing",
+      "title": "Daily Prompt 61",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-61",
-      "day": 61
+      "day": 61,
+      "text": "What's the pettiest thing that has ever changed the course of your life?"
     },
     {
       "id": 38897778,
-      "title": "A Dying Skill",
+      "title": "Daily Prompt 62",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-62",
-      "day": 62
+      "day": 62,
+      "text": "What do you know how to do that will die out with your generation?"
     },
     {
       "id": 38897779,
-      "title": "Let It Take Its Time",
+      "title": "Daily Prompt 63",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-63",
-      "day": 63
+      "day": 63,
+      "text": "What's happening in your life right now that you hope takes its time?"
     },
     {
       "id": 38897781,
-      "title": "Slowly, On Purpose",
+      "title": "Daily Prompt 64",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-64",
-      "day": 64
+      "day": 64,
+      "text": "What do you do slowly on purpose?"
     },
     {
       "id": 38897783,
-      "title": "A Stranger's Kindness",
+      "title": "Daily Prompt 65",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-65",
-      "day": 65
+      "day": 65,
+      "text": "Tell the story of a stranger who was kind to you for under 5 minutes and never found out what it did"
     },
     {
       "id": 38897810,
-      "title": "Money Well Wasted",
+      "title": "Daily Prompt 66",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-66",
-      "day": 66
+      "day": 66,
+      "text": "Write about the most money you ever wasted and why you'd waste it again"
     },
     {
       "id": 38897811,
-      "title": "Liked Or Interesting",
+      "title": "Daily Prompt 67",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-67",
-      "day": 67
+      "day": 67,
+      "text": "Let the part of you that wants to be liked and the part that wants to be interesting argue it out"
     },
     {
       "id": 38897812,
-      "title": "Your Own Advice",
+      "title": "Daily Prompt 68",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-68",
-      "day": 68
+      "day": 68,
+      "text": "Tell yourself the thing you keep telling your friends"
     },
     {
       "id": 38897813,
-      "title": "Quietly Easier",
+      "title": "Daily Prompt 69",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-69",
-      "day": 69
+      "day": 69,
+      "text": "What has become easy so gradually that you never celebrated it?"
     },
     {
       "id": 38897814,
-      "title": "The Pattern In Your Saves",
+      "title": "Daily Prompt 70",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-70",
-      "day": 70
+      "day": 70,
+      "text": "What's the pattern in everything you saved, screenshotted or underlined this month?"
     },
     {
       "id": 38897815,
-      "title": "At Full Strength",
+      "title": "Daily Prompt 71",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-71",
-      "day": 71
+      "day": 71,
+      "text": "Which opinion do you soften every time you say it aloud? Write it at full strength"
     },
     {
       "id": 38897816,
-      "title": "A Horoscope For Your Houseplant",
+      "title": "Daily Prompt 72",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-72",
-      "day": 72
+      "day": 72,
+      "text": "Write a horoscope for your left knee, your inbox or your houseplant"
     },
     {
       "id": 38897817,
-      "title": "The Worst First Line",
+      "title": "Daily Prompt 73",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-73",
-      "day": 73
+      "day": 73,
+      "text": "Write the worst possible opening line of your memoir"
     },
     {
       "id": 38897819,
-      "title": "Getting What You Wanted",
+      "title": "Daily Prompt 74",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-74",
-      "day": 74
+      "day": 74,
+      "text": "Tell the truth about a time you got what you wanted"
     },
     {
       "id": 38897821,
-      "title": "Bought For A Future Self",
+      "title": "Daily Prompt 75",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-75",
-      "day": 75
+      "day": 75,
+      "text": "Write about an object you own purely for who you hoped to be when you bought it"
     },
     {
       "id": 38897823,
-      "title": "The Wrong Compliment",
+      "title": "Daily Prompt 76",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-76",
-      "day": 76
+      "day": 76,
+      "text": "Name the compliment people give you that secretly feels like a misdiagnosis"
     },
     {
       "id": 38897825,
-      "title": "A Tiny Hill To Die On",
+      "title": "Daily Prompt 77",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-77",
-      "day": 77
+      "day": 77,
+      "text": "What is a tiny hill you will gladly die on that doesn't matter in the grand scheme?"
     },
     {
       "id": 38897826,
-      "title": "Six True Contradictions",
+      "title": "Daily Prompt 78",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-78",
-      "day": 78
+      "day": 78,
+      "text": "Write 6 lines that each contradict the one before, all of them true"
     },
     {
       "id": 38897827,
-      "title": "Secret Expertise",
+      "title": "Daily Prompt 79",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-79",
-      "day": 79
+      "day": 79,
+      "text": "What are you an expert in that you've never had the nerve to call expertise?"
     },
     {
       "id": 38897828,
-      "title": "A Holiday The World Needs",
+      "title": "Daily Prompt 80",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-80",
-      "day": 80
+      "day": 80,
+      "text": "Invent a national holiday that the world genuinely needs. What's the date, what do we do, and what do we eat?"
     },
     {
       "id": 38897841,
-      "title": "A Kitchen You'd Know Blindfolded",
+      "title": "Daily Prompt 81",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-81",
-      "day": 81
+      "day": 81,
+      "text": "Whose kitchen would you recognise blindfolded?"
     },
     {
       "id": 38897843,
-      "title": "Who You Message First",
+      "title": "Daily Prompt 82",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-82",
-      "day": 82
+      "day": 82,
+      "text": "Who do you message first when something is funny, and who when something is true?"
     },
     {
       "id": 38897844,
-      "title": "A Friendship By Coincidence",
+      "title": "Daily Prompt 83",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-83",
-      "day": 83
+      "day": 83,
+      "text": "What friendship do you owe entirely to a coincidence?"
     },
     {
       "id": 38897845,
-      "title": "The Least Interesting Person There",
+      "title": "Daily Prompt 84",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-84",
-      "day": 84
+      "day": 84,
+      "text": "Tell a true story in which you're the least interesting person present"
     },
     {
       "id": 38897846,
-      "title": "Where You Last Had It",
+      "title": "Daily Prompt 85",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-85",
-      "day": 85
+      "day": 85,
+      "text": "Write about something you lost, starting from the last place you remember having it"
     },
     {
       "id": 38897847,
-      "title": "Rehearsing To Be Old",
+      "title": "Daily Prompt 86",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-86",
-      "day": 86
+      "day": 86,
+      "text": "What kind of old person are you rehearsing to be?"
     },
     {
       "id": 38897849,
-      "title": "What You're Really Building",
+      "title": "Daily Prompt 87",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-87",
-      "day": 87
+      "day": 87,
+      "text": "What kind of room, table, or world are you actually trying to build"
     },
     {
       "id": 38897850,
-      "title": "Wisdom That Makes No Sense",
+      "title": "Daily Prompt 88",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-88",
-      "day": 88
+      "day": 88,
+      "text": "Which piece of modern \"conventional wisdom\" makes the least sense to you when you watch how people actually live?"
     }
   ],
   "writing": [
     {
       "id": 38897850,
-      "title": "Wisdom That Makes No Sense",
+      "title": "Daily Prompt 88",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-88",
       "part": 2907457,
       "needs": [],
@@ -1216,7 +1304,7 @@
     },
     {
       "id": 38897849,
-      "title": "What You're Really Building",
+      "title": "Daily Prompt 87",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-87",
       "part": 2907457,
       "needs": [],
@@ -1224,7 +1312,7 @@
     },
     {
       "id": 38897847,
-      "title": "Rehearsing To Be Old",
+      "title": "Daily Prompt 86",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-86",
       "part": 2907457,
       "needs": [],
@@ -1232,7 +1320,7 @@
     },
     {
       "id": 38897846,
-      "title": "Where You Last Had It",
+      "title": "Daily Prompt 85",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-85",
       "part": 2907457,
       "needs": [],
@@ -1240,7 +1328,7 @@
     },
     {
       "id": 38897845,
-      "title": "The Least Interesting Person There",
+      "title": "Daily Prompt 84",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-84",
       "part": 2907457,
       "needs": [],
@@ -1248,7 +1336,7 @@
     },
     {
       "id": 38897844,
-      "title": "A Friendship By Coincidence",
+      "title": "Daily Prompt 83",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-83",
       "part": 2907457,
       "needs": [],
@@ -1256,7 +1344,7 @@
     },
     {
       "id": 38897843,
-      "title": "Who You Message First",
+      "title": "Daily Prompt 82",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-82",
       "part": 2907457,
       "needs": [],
@@ -1264,7 +1352,7 @@
     },
     {
       "id": 38897841,
-      "title": "A Kitchen You'd Know Blindfolded",
+      "title": "Daily Prompt 81",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-81",
       "part": 2907457,
       "needs": [],
@@ -1272,7 +1360,7 @@
     },
     {
       "id": 38897828,
-      "title": "A Holiday The World Needs",
+      "title": "Daily Prompt 80",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-80",
       "part": 2907457,
       "needs": [],
@@ -1280,7 +1368,7 @@
     },
     {
       "id": 38897827,
-      "title": "Secret Expertise",
+      "title": "Daily Prompt 79",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-79",
       "part": 2907457,
       "needs": [],
@@ -1288,7 +1376,7 @@
     },
     {
       "id": 38897826,
-      "title": "Six True Contradictions",
+      "title": "Daily Prompt 78",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-78",
       "part": 2907457,
       "needs": [],
@@ -1296,7 +1384,7 @@
     },
     {
       "id": 38897825,
-      "title": "A Tiny Hill To Die On",
+      "title": "Daily Prompt 77",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-77",
       "part": 2907457,
       "needs": [],
@@ -1304,7 +1392,7 @@
     },
     {
       "id": 38897823,
-      "title": "The Wrong Compliment",
+      "title": "Daily Prompt 76",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-76",
       "part": 2907457,
       "needs": [],
@@ -1312,7 +1400,7 @@
     },
     {
       "id": 38897821,
-      "title": "Bought For A Future Self",
+      "title": "Daily Prompt 75",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-75",
       "part": 2907457,
       "needs": [],
@@ -1320,7 +1408,7 @@
     },
     {
       "id": 38897819,
-      "title": "Getting What You Wanted",
+      "title": "Daily Prompt 74",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-74",
       "part": 2907457,
       "needs": [],
@@ -1328,7 +1416,7 @@
     },
     {
       "id": 38897817,
-      "title": "The Worst First Line",
+      "title": "Daily Prompt 73",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-73",
       "part": 2907457,
       "needs": [],
@@ -1336,7 +1424,7 @@
     },
     {
       "id": 38897816,
-      "title": "A Horoscope For Your Houseplant",
+      "title": "Daily Prompt 72",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-72",
       "part": 2907457,
       "needs": [],
@@ -1344,7 +1432,7 @@
     },
     {
       "id": 38897815,
-      "title": "At Full Strength",
+      "title": "Daily Prompt 71",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-71",
       "part": 2907457,
       "needs": [],
@@ -1352,7 +1440,7 @@
     },
     {
       "id": 38897814,
-      "title": "The Pattern In Your Saves",
+      "title": "Daily Prompt 70",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-70",
       "part": 2907457,
       "needs": [],
@@ -1360,7 +1448,7 @@
     },
     {
       "id": 38897813,
-      "title": "Quietly Easier",
+      "title": "Daily Prompt 69",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-69",
       "part": 2907457,
       "needs": [],
@@ -1368,7 +1456,7 @@
     },
     {
       "id": 38897812,
-      "title": "Your Own Advice",
+      "title": "Daily Prompt 68",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-68",
       "part": 2907457,
       "needs": [],
@@ -1376,7 +1464,7 @@
     },
     {
       "id": 38897811,
-      "title": "Liked Or Interesting",
+      "title": "Daily Prompt 67",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-67",
       "part": 2907457,
       "needs": [],
@@ -1384,7 +1472,7 @@
     },
     {
       "id": 38897810,
-      "title": "Money Well Wasted",
+      "title": "Daily Prompt 66",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-66",
       "part": 2907457,
       "needs": [],
@@ -1392,7 +1480,7 @@
     },
     {
       "id": 38897783,
-      "title": "A Stranger's Kindness",
+      "title": "Daily Prompt 65",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-65",
       "part": 2907457,
       "needs": [],
@@ -1400,7 +1488,7 @@
     },
     {
       "id": 38897781,
-      "title": "Slowly, On Purpose",
+      "title": "Daily Prompt 64",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-64",
       "part": 2907457,
       "needs": [],
@@ -1408,7 +1496,7 @@
     },
     {
       "id": 38897779,
-      "title": "Let It Take Its Time",
+      "title": "Daily Prompt 63",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-63",
       "part": 2907457,
       "needs": [],
@@ -1416,7 +1504,7 @@
     },
     {
       "id": 38897778,
-      "title": "A Dying Skill",
+      "title": "Daily Prompt 62",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-62",
       "part": 2907457,
       "needs": [],
@@ -1424,7 +1512,7 @@
     },
     {
       "id": 38897777,
-      "title": "Small, Petty, Life-Changing",
+      "title": "Daily Prompt 61",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-61",
       "part": 2907457,
       "needs": [],
@@ -1432,7 +1520,7 @@
     },
     {
       "id": 38897776,
-      "title": "The Kindest Lie",
+      "title": "Daily Prompt 60",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-60",
       "part": 2907457,
       "needs": [],
@@ -1440,7 +1528,7 @@
     },
     {
       "id": 38897775,
-      "title": "Acknowledgements",
+      "title": "Daily Prompt 59",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-59",
       "part": 2907457,
       "needs": [],
@@ -1448,7 +1536,7 @@
     },
     {
       "id": 38897774,
-      "title": "From Your Notes App",
+      "title": "Daily Prompt 58",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-58",
       "part": 2907457,
       "needs": [],
@@ -1456,7 +1544,7 @@
     },
     {
       "id": 38897773,
-      "title": "The Life You Almost Lived",
+      "title": "Daily Prompt 57",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-57",
       "part": 2907457,
       "needs": [],
@@ -1464,7 +1552,7 @@
     },
     {
       "id": 38897772,
-      "title": "Worse On Purpose",
+      "title": "Daily Prompt 56",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-56",
       "part": 2907457,
       "needs": [],
@@ -1472,7 +1560,7 @@
     },
     {
       "id": 38897771,
-      "title": "In Defence Of Wasting Time",
+      "title": "Daily Prompt 55",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-55",
       "part": 2907457,
       "needs": [],
@@ -1480,7 +1568,7 @@
     },
     {
       "id": 38897770,
-      "title": "Delaying The Decision",
+      "title": "Daily Prompt 54",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-54",
       "part": 2907457,
       "needs": [],
@@ -1488,7 +1576,7 @@
     },
     {
       "id": 38897769,
-      "title": "The Life of a Stranger",
+      "title": "Daily Prompt 53",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-53",
       "part": 2907457,
       "needs": [],
@@ -1496,7 +1584,7 @@
     },
     {
       "id": 38897768,
-      "title": "A Grudge Worth Keeping",
+      "title": "Daily Prompt 52",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-52",
       "part": 2907457,
       "needs": [],
@@ -1504,7 +1592,7 @@
     },
     {
       "id": 38897767,
-      "title": "The Room You Never Left",
+      "title": "Daily Prompt 51",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-51",
       "part": 2907457,
       "needs": [],
@@ -1512,7 +1600,7 @@
     },
     {
       "id": 38897751,
-      "title": "Not A Trait After All",
+      "title": "Daily Prompt 50",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-50",
       "part": 2907457,
       "needs": [],
@@ -1520,7 +1608,7 @@
     },
     {
       "id": 38897749,
-      "title": "Unchosen, Now Loved",
+      "title": "Daily Prompt 49",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-49",
       "part": 2907457,
       "needs": [],
@@ -1528,7 +1616,7 @@
     },
     {
       "id": 38897748,
-      "title": "A Day Well Lived",
+      "title": "Daily Prompt 48",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-48",
       "part": 2907457,
       "needs": [],
@@ -1536,7 +1624,7 @@
     },
     {
       "id": 38897747,
-      "title": "Do As I Say",
+      "title": "Daily Prompt 47",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-47",
       "part": 2907457,
       "needs": [],
@@ -1544,7 +1632,7 @@
     },
     {
       "id": 38897746,
-      "title": "Let It Stay Difficult",
+      "title": "Daily Prompt 46",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-46",
       "part": 2907457,
       "needs": [],
@@ -1552,7 +1640,7 @@
     },
     {
       "id": 38897744,
-      "title": "A Self Made Of Changed Minds",
+      "title": "Daily Prompt 45",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-45",
       "part": 2907457,
       "needs": [],
@@ -1560,7 +1648,7 @@
     },
     {
       "id": 38897743,
-      "title": "A Footnote To Yourself",
+      "title": "Daily Prompt 44",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-44",
       "part": 2907457,
       "needs": [],
@@ -1568,7 +1656,7 @@
     },
     {
       "id": 38897742,
-      "title": "The Same Thing, Twice",
+      "title": "Daily Prompt 43",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-43",
       "part": 2907457,
       "needs": [],
@@ -1576,7 +1664,7 @@
     },
     {
       "id": 38897741,
-      "title": "Borrowed Delight",
+      "title": "Daily Prompt 42",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-42",
       "part": 2907457,
       "needs": [],
@@ -1584,7 +1672,7 @@
     },
     {
       "id": 38897739,
-      "title": "Your Earlier Self Disagrees",
+      "title": "Daily Prompt 41",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-41",
       "part": 2907457,
       "needs": [],
@@ -1592,7 +1680,7 @@
     },
     {
       "id": 38897738,
-      "title": "The Good Guest",
+      "title": "Daily Prompt 40",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-40",
       "part": 2907457,
       "needs": [],
@@ -1600,7 +1688,7 @@
     },
     {
       "id": 38897736,
-      "title": "Once Impressive",
+      "title": "Daily Prompt 39",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-39",
       "part": 2907457,
       "needs": [],
@@ -1608,7 +1696,7 @@
     },
     {
       "id": 38897735,
-      "title": "The Photo Nobody Took",
+      "title": "Daily Prompt 38",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-38",
       "part": 2907457,
       "needs": [],
@@ -1616,7 +1704,7 @@
     },
     {
       "id": 38897734,
-      "title": "What It's Worth",
+      "title": "Daily Prompt 37",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-37",
       "part": 2907457,
       "needs": [],
@@ -1624,7 +1712,7 @@
     },
     {
       "id": 38897733,
-      "title": "When Everyone Stopped Trying",
+      "title": "Daily Prompt 36",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-36",
       "part": 2907457,
       "needs": [],
@@ -1632,7 +1720,7 @@
     },
     {
       "id": 38897719,
-      "title": "The Object That Stayed",
+      "title": "Daily Prompt 35",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-35",
       "part": 2907457,
       "needs": [],
@@ -1640,7 +1728,7 @@
     },
     {
       "id": 38897718,
-      "title": "What People Apologise For",
+      "title": "Daily Prompt 34",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-34",
       "part": 2907457,
       "needs": [],
@@ -1648,7 +1736,7 @@
     },
     {
       "id": 38897717,
-      "title": "Two Kinds Of Lovely",
+      "title": "Daily Prompt 33",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-33",
       "part": 2907457,
       "needs": [],
@@ -1656,7 +1744,7 @@
     },
     {
       "id": 38897716,
-      "title": "The Unwritten Rule",
+      "title": "Daily Prompt 32",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-32",
       "part": 2907457,
       "needs": [],
@@ -1664,7 +1752,7 @@
     },
     {
       "id": 38897715,
-      "title": "The Small Favour",
+      "title": "Daily Prompt 31",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-31",
       "part": 2907457,
       "needs": [],
@@ -1672,7 +1760,7 @@
     },
     {
       "id": 38897714,
-      "title": "Yesterday, As A Novel",
+      "title": "Daily Prompt 30",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-30",
       "part": 2907457,
       "needs": [],
@@ -1680,7 +1768,7 @@
     },
     {
       "id": 38897713,
-      "title": "A Small Act Of Care",
+      "title": "Daily Prompt 29",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-29",
       "part": 2907457,
       "needs": [],
@@ -1688,7 +1776,7 @@
     },
     {
       "id": 38897712,
-      "title": "Unreasonably, I Wish",
+      "title": "Daily Prompt 28",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-28",
       "part": 2907457,
       "needs": [],
@@ -1696,7 +1784,7 @@
     },
     {
       "id": 38897711,
-      "title": "Five Stars For The Ordinary",
+      "title": "Daily Prompt 27",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-27",
       "part": 2907457,
       "needs": [],
@@ -1704,7 +1792,7 @@
     },
     {
       "id": 38897710,
-      "title": "The Place You Won't Name",
+      "title": "Daily Prompt 26",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-26",
       "part": 2907457,
       "needs": [],
@@ -1712,7 +1800,7 @@
     },
     {
       "id": 38897709,
-      "title": "Changed Without Announcing",
+      "title": "Daily Prompt 25",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-25",
       "part": 2907457,
       "needs": [],
@@ -1720,7 +1808,7 @@
     },
     {
       "id": 38897708,
-      "title": "The Smallest Detail",
+      "title": "Daily Prompt 24",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-24",
       "part": 2907457,
       "needs": [],
@@ -1728,7 +1816,7 @@
     },
     {
       "id": 38897707,
-      "title": "The Last Surprise",
+      "title": "Daily Prompt 23",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-23",
       "part": 2907457,
       "needs": [],
@@ -1736,7 +1824,7 @@
     },
     {
       "id": 38897706,
-      "title": "A Love Letter",
+      "title": "Daily Prompt 22",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-22",
       "part": 2907457,
       "needs": [],
@@ -1744,7 +1832,7 @@
     },
     {
       "id": 38897704,
-      "title": "Learnt By Repetition",
+      "title": "Daily Prompt 21",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-21",
       "part": 2907457,
       "needs": [],
@@ -1752,7 +1840,7 @@
     },
     {
       "id": 38897684,
-      "title": "Let The Song Move You",
+      "title": "Daily Prompt 20",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-20",
       "part": 2907457,
       "needs": [],
@@ -1760,7 +1848,7 @@
     },
     {
       "id": 38897683,
-      "title": "The Ordinary Work Of Ambition",
+      "title": "Daily Prompt 19",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-19",
       "part": 2907457,
       "needs": [],
@@ -1768,7 +1856,7 @@
     },
     {
       "id": 38897682,
-      "title": "Unpraised Beauty",
+      "title": "Daily Prompt 18",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-18",
       "part": 2907457,
       "needs": [],
@@ -1776,7 +1864,7 @@
     },
     {
       "id": 38897681,
-      "title": "Two Feelings, One Page",
+      "title": "Daily Prompt 17",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-17",
       "part": 2907457,
       "needs": [],
@@ -1784,7 +1872,7 @@
     },
     {
       "id": 38897680,
-      "title": "A Question For Tomorrow",
+      "title": "Daily Prompt 16",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-16",
       "part": 2907457,
       "needs": [],
@@ -1792,7 +1880,7 @@
     },
     {
       "id": 38897679,
-      "title": "Long After Dinner",
+      "title": "Daily Prompt 15",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-15",
       "part": 2907457,
       "needs": [],
@@ -1800,7 +1888,7 @@
     },
     {
       "id": 38897678,
-      "title": "The Question You're Waiting For",
+      "title": "Daily Prompt 14",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-14",
       "part": 2907457,
       "needs": [],
@@ -1808,7 +1896,7 @@
     },
     {
       "id": 38897677,
-      "title": "Overheard",
+      "title": "Daily Prompt 13",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-13",
       "part": 2907457,
       "needs": [],
@@ -1816,7 +1904,7 @@
     },
     {
       "id": 38897676,
-      "title": "A Tiny Manifesto",
+      "title": "Daily Prompt 12",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-12",
       "part": 2907457,
       "needs": [],
@@ -1824,7 +1912,7 @@
     },
     {
       "id": 38897675,
-      "title": "The Part You'd Keep",
+      "title": "Daily Prompt 11",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-11",
       "part": 2907457,
       "needs": [],
@@ -1832,7 +1920,7 @@
     },
     {
       "id": 38897658,
-      "title": "Embarrassingly In Love",
+      "title": "Daily Prompt 10",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-10",
       "part": 2907457,
       "needs": [],
@@ -1840,7 +1928,7 @@
     },
     {
       "id": 38784826,
-      "title": "Pretending Not To Know",
+      "title": "Daily Prompt 8",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-8",
       "part": 2907457,
       "needs": [],
@@ -1848,7 +1936,7 @@
     },
     {
       "id": 38784825,
-      "title": "Writing For No One",
+      "title": "Daily Prompt 6",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-6",
       "part": 2907457,
       "needs": [],
@@ -1856,7 +1944,7 @@
     },
     {
       "id": 38784824,
-      "title": "The Moment You'd Already Changed",
+      "title": "Daily Prompt 5",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-5",
       "part": 2907457,
       "needs": [],
@@ -1864,7 +1952,7 @@
     },
     {
       "id": 38784823,
-      "title": "Things You've Stopped Caring About",
+      "title": "Daily Prompt 7",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-7",
       "part": 2907457,
       "needs": [],
@@ -1872,7 +1960,7 @@
     },
     {
       "id": 38784822,
-      "title": "Letting It Be Easy",
+      "title": "Daily Prompt 9",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-9",
       "part": 2907457,
       "needs": [],
@@ -1880,7 +1968,7 @@
     },
     {
       "id": 38784821,
-      "title": "Your Useless Genius",
+      "title": "Daily Prompt 3",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-3",
       "part": 2907457,
       "needs": [],
@@ -1888,7 +1976,7 @@
     },
     {
       "id": 38784820,
-      "title": "Today, Through Your Senses",
+      "title": "Daily Prompt 4",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-4",
       "part": 2907457,
       "needs": [],
@@ -1896,7 +1984,7 @@
     },
     {
       "id": 38784819,
-      "title": "The Decision You Got Right",
+      "title": "Daily Prompt 2",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-2",
       "part": 2907457,
       "needs": [],
@@ -1904,7 +1992,7 @@
     },
     {
       "id": 38784817,
-      "title": "The Untold Version",
+      "title": "Daily Prompt 1",
       "url": "https://community.creativeliving.world/c/daily-prompts/daily-prompt-1",
       "part": 2907457,
       "needs": [],
