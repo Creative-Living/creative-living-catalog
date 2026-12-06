@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T15:37:44.908Z",
+    "generated_at": "2026-12-06T15:39:35.201Z",
     "build_version": "sync 558ff25",
     "community": "community.creativeliving.world",
     "warnings_count": 24
@@ -581,8 +581,7 @@
         595587
       ],
       "cover": "https://assets-v2.circle.so/uza5r7x3l4yef8d91mm7womnq4j8",
-      "time": 595581,
-      "type": 595577
+      "time": 595581
     },
     {
       "id": 38770618,
@@ -2000,7 +1999,7 @@
     },
     {
       "id": 38784799,
-      "title": "Week-long morning writing practice: Imagining Your Way Back to Life",
+      "title": "Imagining Your Way Back to Life (Week-long morning writing practice)",
       "url": "https://community.creativeliving.world/c/expression-exercises/week-long-morning-writing-practice-imagining-your-way-back-to-life",
       "part": 2907458,
       "needs": [
@@ -2013,7 +2012,7 @@
     },
     {
       "id": 38784798,
-      "title": "Personal Column Writing: Ordinary Moments",
+      "title": "Ordinary Moments",
       "url": "https://community.creativeliving.world/c/expression-exercises/personal-column-writing-ordinary-moments",
       "part": 2907458,
       "needs": [
@@ -2026,7 +2025,7 @@
     },
     {
       "id": 38784796,
-      "title": "Personal Column Writing: Your Contradictions",
+      "title": "Your Contradictions",
       "url": "https://community.creativeliving.world/c/expression-exercises/personal-column-writing-your-contradictions",
       "part": 2907458,
       "needs": [
@@ -2052,7 +2051,7 @@
     },
     {
       "id": 38784792,
-      "title": "Personal Column Writing: Versions of You",
+      "title": "Versions of You",
       "url": "https://community.creativeliving.world/c/expression-exercises/personal-column-writing-versions-of-you",
       "part": 2907458,
       "needs": [
@@ -2481,17 +2480,8 @@
       "outcome": "The difference between having ideas and having your own, and where yours have been hiding."
     },
     {
-      "id": 2964934,
-      "title": "One Object Three Sentences",
-      "url": "https://community.creativeliving.world/c/one-object-three-sentences",
-      "rows": [
-        612722
-      ],
-      "outcome": "A quick, playful practice to shake off the dust and find words only you could have written."
-    },
-    {
       "id": 2964933,
-      "title": "Expression Masterclass: Shitty First Draft",
+      "title": "Shitty First Draft",
       "url": "https://community.creativeliving.world/c/expression-masterclass-shitty-first-draft",
       "rows": [
         612722
@@ -2500,7 +2490,7 @@
     },
     {
       "id": 2964932,
-      "title": "Expanded Capacity Masterclass",
+      "title": "Expanded Capacity",
       "url": "https://community.creativeliving.world/c/expanded-capacity-masterclass",
       "rows": [
         612721
