@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T04:22:24.145Z",
+    "generated_at": "2026-12-07T13:41:00.022Z",
     "build_version": "sync cb037c5",
     "community": "community.creativeliving.world",
     "warnings_count": 0
@@ -658,13 +658,22 @@
   ],
   "top_picks": [
     {
-      "id": 38783607
+      "id": 38788809
     },
     {
-      "id": 38786757
+      "id": 38788490
     },
     {
-      "id": 38783205
+      "id": 38783698
+    },
+    {
+      "id": 38771842
+    },
+    {
+      "id": 38770073
+    },
+    {
+      "id": 38770271
     }
   ],
   "writing_challenges": [
@@ -2560,7 +2569,7 @@
       "id": 2957305,
       "title": "Writing Your Future",
       "url": "https://community.creativeliving.world/c/writing-your-future",
-      "cover": "https://assets-v2.circle.so/0vaqxapfvgglmm74rbjzgr55edco",
+      "cover": "https://assets-v2.circle.so/hpm4wrx9jvyp1c44ydq84y1folpl",
       "weeks": 2,
       "minutes_per_day": 20,
       "outcome": "A week of writing the future you actually want, not a vision board, and a creative commitment to hold yourself to."
@@ -2587,14 +2596,14 @@
       "id": 2957184,
       "title": "Say The Damn Thing",
       "url": "https://community.creativeliving.world/c/say-the-damn-thing",
-      "cover": "https://assets-v2.circle.so/zzxmo6wgkxfpdu368wuqyl6m2qcl",
+      "cover": "https://assets-v2.circle.so/ipsmkeqkoy5fdr95918lvz3pd5p8",
       "weeks": 2,
       "minutes_per_day": 20,
       "outcome": "The nerve to say what you actually mean, and a body that lets your ideas take up space."
     },
     {
       "id": 2957150,
-      "title": "Publishing Your Work",
+      "title": "Publishing Your Work (Challenge)",
       "url": "https://community.creativeliving.world/c/publishing-your-work",
       "cover": "https://assets-v2.circle.so/rpztemwt5vez9zskv03069vxikk4",
       "weeks": 4,
@@ -2603,7 +2612,7 @@
     },
     {
       "id": 2957105,
-      "title": "Personal Column Writing",
+      "title": "Personal Column Writing (Challenge)",
       "url": "https://community.creativeliving.world/c/personal-column-writing",
       "cover": "https://assets-v2.circle.so/iz5jzh04h5mly35bavmbd8t5z8y7",
       "weeks": 4,
@@ -2612,7 +2621,7 @@
     },
     {
       "id": 2957088,
-      "title": "New Season ( of Revelations )",
+      "title": "New Season (of Revelations)",
       "url": "https://community.creativeliving.world/c/new-season-of-revelations",
       "cover": "https://assets-v2.circle.so/kja08st3mt88h9pw6zm1a5n9wpu1",
       "weeks": 2,
@@ -2623,7 +2632,7 @@
       "id": 2956383,
       "title": "Into The Deep: Tantra",
       "url": "https://community.creativeliving.world/c/into-the-deep-tantra",
-      "cover": "https://assets-v2.circle.so/mgam0ypsz4dl5sdbl6es4aqe7bfu",
+      "cover": "https://assets-v2.circle.so/5mw0hjlosvqg4uo1d2p1mul7rke5",
       "weeks": 2,
       "minutes_per_day": 60,
       "outcome": "Kundalini practices and mantras that clear old patterns, sharpen your creative vision and give you the energy to turn ideas into form"
@@ -2639,7 +2648,7 @@
     },
     {
       "id": 2907481,
-      "title": "Expanded Collection (NS 101)",
+      "title": "Expanded Collection (Nervous System 101)|",
       "url": "https://community.creativeliving.world/c/expanded-collection-ns-101",
       "cover": "https://assets-v2.circle.so/ujeff3spfnhtks0ivew9oaarynt9",
       "weeks": 2,
