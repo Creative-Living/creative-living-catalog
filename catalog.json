@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T15:39:35.201Z",
-    "build_version": "sync 558ff25",
+    "generated_at": "2026-12-07T04:08:30.116Z",
+    "build_version": "sync cb037c5",
     "community": "community.creativeliving.world",
-    "warnings_count": 24
+    "warnings_count": 15
   },
   "labels": [
     {
@@ -634,11 +634,6 @@
     }
   ],
   "weekly_picks": [
-    {
-      "week_start": "2026-11-23",
-      "am": 38770073,
-      "pm": 38769530
-    },
     {
       "week_start": "2026-11-30",
       "am": 38771232,
@@ -2007,7 +2002,7 @@
         595586,
         610872
       ],
-      "cover": "https://assets-v2.circle.so/tqdcrwmtrcgl3jd2g76dqfaij7jq",
+      "cover": "https://assets-v2.circle.so/kuvlr6dweacd4rq1z66lmvjuaayb",
       "time": 595581
     },
     {
@@ -2020,7 +2015,7 @@
         610873,
         610874
       ],
-      "cover": "https://assets-v2.circle.so/5clzizbyqvpocs7adzemzd5garsm",
+      "cover": "https://assets-v2.circle.so/3pa3ot9lfbhu8ogpo0d9h6edu96y",
       "time": 595581
     },
     {
@@ -2033,7 +2028,7 @@
         610873,
         610874
       ],
-      "cover": "https://assets-v2.circle.so/swylc4lg6lcceku2iqz7qgvy4qxy",
+      "cover": "https://assets-v2.circle.so/8korpawjfj2n1m4uy4c2vli91pno",
       "time": 595581
     },
     {
@@ -2046,7 +2041,7 @@
         610873,
         610874
       ],
-      "cover": "https://assets-v2.circle.so/729s6ecd16edcdco01jffhn1c2g7",
+      "cover": "https://assets-v2.circle.so/x5o3q3o97mik0mot857qm38dgzmf",
       "time": 595580
     },
     {
@@ -2058,7 +2053,7 @@
         595583,
         595587
       ],
-      "cover": "https://assets-v2.circle.so/8h0izghsl33qaixd5h5l3gx696ay",
+      "cover": "https://assets-v2.circle.so/mt3ds6tvqu7rgmxx2x3ajnjy9fs6",
       "time": 595581
     },
     {
@@ -2070,7 +2065,7 @@
         595586,
         610873
       ],
-      "cover": "https://assets-v2.circle.so/s3dcxcyczx6p3nrcwll16tod32e8",
+      "cover": "https://assets-v2.circle.so/qu0msadue2ku5mvphe4sb908xdm8",
       "time": 595581
     },
     {
@@ -2083,7 +2078,7 @@
         595586,
         595587
       ],
-      "cover": "https://assets-v2.circle.so/iwih39ybqq7m1zwgghe28uona9ua",
+      "cover": "https://assets-v2.circle.so/ylm358zsnkz7n0y9m637hbzn2z4s",
       "time": 595581
     },
     {
@@ -2096,7 +2091,7 @@
         595586,
         595587
       ],
-      "cover": "https://assets-v2.circle.so/mxhruvh937wvf6u795tfwusuv774",
+      "cover": "https://assets-v2.circle.so/pke7cza6dx56gflhjd7wybh9jvwp",
       "time": 595580
     },
     {
@@ -2108,7 +2103,7 @@
         610872,
         610873
       ],
-      "cover": "https://assets-v2.circle.so/k9wn1y7yvou75ngit15aoktqv6tc",
+      "cover": "https://assets-v2.circle.so/dys0p4giet52dbbnz118cv5bnbay",
       "time": 595582
     },
     {
@@ -2120,7 +2115,7 @@
         610872,
         610874
       ],
-      "cover": "https://assets-v2.circle.so/tshzkao48bbz1i2g9t42iqub45og",
+      "cover": "https://assets-v2.circle.so/rqj5s7wq8jm90dz41bisknbd7b54",
       "time": 595581
     },
     {
@@ -2132,7 +2127,7 @@
         610872,
         610873
       ],
-      "cover": "https://assets-v2.circle.so/j31591km6ugdlwm94jk4r1l9j2o4",
+      "cover": "https://assets-v2.circle.so/6ekxf0440bwvuygnih4mgqth50db",
       "time": 618811
     },
     {
@@ -2143,7 +2138,7 @@
       "needs": [
         610873
       ],
-      "cover": "https://assets-v2.circle.so/f7brba2ows8sj367mpv8d9iksj2y",
+      "cover": "https://assets-v2.circle.so/6u1744sc496rdow061v1t3g1x8jk",
       "time": 618811
     },
     {
@@ -2155,7 +2150,7 @@
         595583,
         610874
       ],
-      "cover": "https://assets-v2.circle.so/swq5pr54sk0xp9tbpdjtddmapbp6",
+      "cover": "https://assets-v2.circle.so/egf9kcs6dlj8qf7h4frwcwtqm9zx",
       "time": 595581
     },
     {
@@ -2166,7 +2161,7 @@
       "needs": [
         610874
       ],
-      "cover": "https://assets-v2.circle.so/tjg6izd7hgmp7f8g8sxf63yxqnlb",
+      "cover": "https://assets-v2.circle.so/jilgpss11aepwrnvh6bdcnqen1bu",
       "time": 595581
     },
     {
@@ -2179,7 +2174,7 @@
         595587,
         610873
       ],
-      "cover": "https://assets-v2.circle.so/48f0u6th718o37sz5punfrhjra3b",
+      "cover": "https://assets-v2.circle.so/pi7mn59guvkztp9axztxajzf3imu",
       "time": 595582
     },
     {
@@ -2191,7 +2186,7 @@
         595583,
         595587
       ],
-      "cover": "https://assets-v2.circle.so/7zkvhmeogr4vpojqavci9l4vwloh",
+      "cover": "https://assets-v2.circle.so/m2w0gkl87byaorkzbl2mwsvfxbja",
       "time": 595581
     },
     {
@@ -2203,7 +2198,7 @@
         595586,
         610874
       ],
-      "cover": "https://assets-v2.circle.so/9yl1jx67brsf4jzqha4ti7bzpqg2",
+      "cover": "https://assets-v2.circle.so/k5nb1xwr1qzzoqi1oc5f747ef1b9",
       "time": 595581
     },
     {
@@ -2216,7 +2211,7 @@
         610873,
         610874
       ],
-      "cover": "https://assets-v2.circle.so/fwtgqad4jq999g5ytfhyutlun9jx",
+      "cover": "https://assets-v2.circle.so/xoc34a27owrpykv66uvn8oiv8vuh",
       "time": 595580
     },
     {
@@ -2229,7 +2224,7 @@
         610872,
         610873
       ],
-      "cover": "https://assets-v2.circle.so/e82ax1zty86a7ib9too48oz6i9tr",
+      "cover": "https://assets-v2.circle.so/rbdjud6napwaei8qpx18wpu045p9",
       "time": 595582
     },
     {
@@ -2241,7 +2236,7 @@
         610873,
         610874
       ],
-      "cover": "https://assets-v2.circle.so/pifqt0ft2ql6u0nirdj28qkgjfr5",
+      "cover": "https://assets-v2.circle.so/ymqieaw0mmrl664blg15yn4uqoq5",
       "time": 595581
     },
     {
@@ -2254,7 +2249,7 @@
         595587,
         610873
       ],
-      "cover": "https://assets-v2.circle.so/d3zfhg56uirz6yladny7oon94a8f",
+      "cover": "https://assets-v2.circle.so/derlzbdmnz5933uv51raa49uva3x",
       "time": 595580
     },
     {
@@ -2267,7 +2262,7 @@
         595586,
         610873
       ],
-      "cover": "https://assets-v2.circle.so/9539yoqljuktiljli7be0lbjayy7",
+      "cover": "https://assets-v2.circle.so/6lxtxua7r9k7i0tdbxscustop004",
       "time": 595581
     },
     {
@@ -2280,7 +2275,7 @@
         610873,
         610874
       ],
-      "cover": "https://assets-v2.circle.so/qjz6ygs8tairo7entz3ynvv9qwah",
+      "cover": "https://assets-v2.circle.so/uuelgx4bf0bgg7r7495nuub1juh3",
       "time": 595581
     },
     {
@@ -2293,7 +2288,7 @@
         595586,
         610873
       ],
-      "cover": "https://assets-v2.circle.so/kibepph1n43epjb7nki3bwzo5uu2",
+      "cover": "https://assets-v2.circle.so/xet32irk9tj38r4420f665i1ttpd",
       "time": 595580
     },
     {
@@ -2305,7 +2300,7 @@
         610872,
         610873
       ],
-      "cover": "https://assets-v2.circle.so/l4u9enbj0o5ex0n61y7hz0v0gm7t",
+      "cover": "https://assets-v2.circle.so/07tkwv6u0yjsv2uhw9bctwt20i5j",
       "time": 595581
     },
     {
@@ -2317,7 +2312,7 @@
         610872,
         610873
       ],
-      "cover": "https://assets-v2.circle.so/i2u3ftavs3ym6rbq6jnrjzz8bgqy",
+      "cover": "https://assets-v2.circle.so/kmx3x610wbkqhiuwjph1bxm0th1o",
       "time": 595581
     },
     {
@@ -2330,7 +2325,7 @@
         610872,
         610873
       ],
-      "cover": "https://assets-v2.circle.so/sjeq1kls5zqap1ydi4tk2xwbt3a9",
+      "cover": "https://assets-v2.circle.so/opd11cdo4mtslybp8979ihnxdm86",
       "time": 595581
     },
     {
@@ -2343,7 +2338,7 @@
         595586,
         610874
       ],
-      "cover": "https://assets-v2.circle.so/zfkgavrczwri2hpgzluo0t2tudis",
+      "cover": "https://assets-v2.circle.so/pgt8tganf103sgsdrzo0xyamscvu",
       "time": 595581
     },
     {
@@ -2355,7 +2350,7 @@
         595583,
         595586
       ],
-      "cover": "https://assets-v2.circle.so/sjaa9hdqkk90s63p0t8o76p7szgs",
+      "cover": "https://assets-v2.circle.so/qlmgt7nowztk463jdaiv55xohjtm",
       "time": 595580
     },
     {
@@ -2367,7 +2362,7 @@
         595583,
         595586
       ],
-      "cover": "https://assets-v2.circle.so/mpc8x07ewmjlixa81nko73j5yhie",
+      "cover": "https://assets-v2.circle.so/a17dymeaszlqfocsx21xpdu5zb6k",
       "time": 595580
     },
     {
@@ -2378,7 +2373,7 @@
       "needs": [
         610874
       ],
-      "cover": "https://assets-v2.circle.so/bhj4tprc1ue15kkqilppfkn3ci17",
+      "cover": "https://assets-v2.circle.so/v2zocfsf4y6kcszw6palsr9eghj6",
       "time": 595581
     },
     {
@@ -2391,7 +2386,7 @@
         595586,
         595587
       ],
-      "cover": "https://assets-v2.circle.so/ndb2yew6lo57wb8simasq1gc4l0m",
+      "cover": "https://assets-v2.circle.so/cvwz3cy7vistl8i6o7mny2y1h4z5",
       "time": 595581
     },
     {
@@ -2404,7 +2399,7 @@
         610873,
         610874
       ],
-      "cover": "https://assets-v2.circle.so/en1su66kzd97sxqf187fv8rzh8yu",
+      "cover": "https://assets-v2.circle.so/of8k726vlowztfqf2ok24dvzu9wc",
       "time": 595581
     },
     {
@@ -2416,7 +2411,7 @@
         595586,
         610872
       ],
-      "cover": "https://assets-v2.circle.so/n26iek1492i2ygu3xbg8xsnomiyx",
+      "cover": "https://assets-v2.circle.so/ca30na4x59dlr3uvfxw8ypo2s6l2",
       "time": 595581
     },
     {
@@ -2428,7 +2423,7 @@
         595586,
         610872
       ],
-      "cover": "https://assets-v2.circle.so/pl0iyr4t7n62qql7zho4lpq62sog",
+      "cover": "https://assets-v2.circle.so/ewz3csxsimf2y7i6a3u8k0ok1lsk",
       "time": 595581
     }
   ],
@@ -2539,6 +2534,7 @@
       "id": 2957327,
       "title": "Writing From the Messy Middle",
       "url": "https://community.creativeliving.world/c/writing-from-the-messy-middle",
+      "cover": "https://assets-v2.circle.so/4fy6cz48bnng5vyy2x3t7goarkw2",
       "weeks": 1,
       "minutes_per_day": 20,
       "outcome": "Permission and prompts to create from exactly where you are, mess and all, instead of waiting until you've figured it out."
@@ -2547,6 +2543,7 @@
       "id": 2957305,
       "title": "Writing Your Future",
       "url": "https://community.creativeliving.world/c/writing-your-future",
+      "cover": "https://assets-v2.circle.so/4u699myql921t6emyb8oaqazfuv9",
       "weeks": 2,
       "minutes_per_day": 20,
       "outcome": "A week of writing the future you actually want, not a vision board, and a creative commitment to hold yourself to."
@@ -2555,6 +2552,7 @@
       "id": 2957298,
       "title": "Writing For Impact + Cultural Contribution",
       "url": "https://community.creativeliving.world/c/writing-for-impact-cultural-contribution",
+      "cover": "https://assets-v2.circle.so/li83bx46hg7g77m29jvwoshakjw8",
       "weeks": 3,
       "minutes_per_day": 20,
       "outcome": "A clear sense of the threads in your work and the worldview behind them, so you can create work that matters without burning out."
@@ -2563,6 +2561,7 @@
       "id": 2957192,
       "title": "Uncover Original Thinking",
       "url": "https://community.creativeliving.world/c/uncover-original-thinking",
+      "cover": "https://assets-v2.circle.so/8ter50eg49mp9a2mymt1a6fhcijv",
       "weeks": 5,
       "minutes_per_day": 20,
       "outcome": "Your own thinking back: daily rituals for noticing, the opinions you've been softening, and the obsessions that are really your material."
@@ -2571,6 +2570,7 @@
       "id": 2957184,
       "title": "Say The Damn Thing",
       "url": "https://community.creativeliving.world/c/say-the-damn-thing",
+      "cover": "https://assets-v2.circle.so/orinh5w2kbnvgwvxczn2jxiq13gx",
       "weeks": 2,
       "minutes_per_day": 20,
       "outcome": "The nerve to say what you actually mean, and a body that lets your ideas take up space."
@@ -2579,6 +2579,7 @@
       "id": 2957150,
       "title": "Publishing Your Work",
       "url": "https://community.creativeliving.world/c/publishing-your-work",
+      "cover": "https://assets-v2.circle.so/rpztemwt5vez9zskv03069vxikk4",
       "weeks": 4,
       "minutes_per_day": 20,
       "outcome": "Four weeks, four published pieces, and a body that no longer shrinks right before you hit send."
@@ -2587,6 +2588,7 @@
       "id": 2957105,
       "title": "Personal Column Writing",
       "url": "https://community.creativeliving.world/c/personal-column-writing",
+      "cover": "https://assets-v2.circle.so/iz5jzh04h5mly35bavmbd8t5z8y7",
       "weeks": 4,
       "minutes_per_day": 20,
       "outcome": "The form for a personal column, a pile of drafts written from strangers, humiliations and contradictions, and the one piece worth growing."
@@ -2595,14 +2597,16 @@
       "id": 2957088,
       "title": "New Season ( of Revelations )",
       "url": "https://community.creativeliving.world/c/new-season-of-revelations",
+      "cover": "https://assets-v2.circle.so/kja08st3mt88h9pw6zm1a5n9wpu1",
       "weeks": 2,
       "minutes_per_day": 60,
       "outcome": "An honest look at what you made, what you were protecting, and what's ready to shift, so you can choose your next season on purpose."
     },
     {
       "id": 2956383,
-      "title": "Into The Deep : Tantra",
+      "title": "Into The Deep: Tantra",
       "url": "https://community.creativeliving.world/c/into-the-deep-tantra",
+      "cover": "https://assets-v2.circle.so/mgam0ypsz4dl5sdbl6es4aqe7bfu",
       "weeks": 2,
       "minutes_per_day": 60,
       "outcome": "Kundalini practices and mantras that clear old patterns, sharpen your creative vision and give you the energy to turn ideas into form"
@@ -2611,6 +2615,7 @@
       "id": 2907482,
       "title": "Creating from The Body (YIN)",
       "url": "https://community.creativeliving.world/c/creating-from-the-body-yin",
+      "cover": "https://assets-v2.circle.so/d4nkml34ci1pqm7rfm3hv18kxexp",
       "weeks": 2,
       "minutes_per_day": 20,
       "outcome": "A body that's softer, clearer and ready to create, with short Yin, breath and sound practices to come back to whenever you feel stuck or full."
@@ -2619,6 +2624,7 @@
       "id": 2907481,
       "title": "Expanded Collection (NS 101)",
       "url": "https://community.creativeliving.world/c/expanded-collection-ns-101",
+      "cover": "https://assets-v2.circle.so/ujeff3spfnhtks0ivew9oaarynt9",
       "weeks": 2,
       "minutes_per_day": 15,
       "outcome": "An understanding of how your nervous system shapes your creativity, and simple practices to hold more visibility and expansion without shutting down."
@@ -2626,7 +2632,7 @@
   ],
   "links": {
     "bookmarks": "https://community.creativeliving.world/bookmarks",
-    "guidelines": "https://community.creativeliving.world/c/how-to-use-cl/how-to-use-cl",
+    "guidelines": "https://community.creativeliving.world/c/how-to-use-cl/community-guidelines",
     "studio": "https://community.creativeliving.world/c/the-studio",
     "daily_prompts": "https://community.creativeliving.world/c/daily-prompts",
     "expression_exercises": "https://community.creativeliving.world/c/expression-exercises",
@@ -2636,12 +2642,12 @@
     "how_to_use": "https://community.creativeliving.world/c/how-to-use-cl",
     "announcements": "https://community.creativeliving.world/c/announcements-a63cbe",
     "calendar": "https://community.creativeliving.world/c/calendar",
-    "share_your_work": "https://community.creativeliving.world/c/share-your-work-6459de",
+    "share_your_work": "https://community.creativeliving.world/c/share-your-work",
     "local_meetups": "https://community.creativeliving.world/c/local-meetups",
     "coworking": "https://community.creativeliving.world/c/co-working-body-doubling",
     "celebrations": "https://community.creativeliving.world/c/celebrations",
     "skills_exchange": "https://community.creativeliving.world/c/skills-exchange",
-    "group_chat": "https://community.creativeliving.world/c/group-chat-no-rules"
+    "group_chat": "https://community.creativeliving.world/c/community-chat-335ef6"
   },
   "covers": {
     "foundations": "https://assets-v2.circle.so/fnvf35xue8rrzfjwe4ecsox0su3z"
