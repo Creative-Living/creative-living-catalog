@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T04:08:30.116Z",
+    "generated_at": "2026-12-07T04:22:24.145Z",
     "build_version": "sync cb037c5",
     "community": "community.creativeliving.world",
-    "warnings_count": 15
+    "warnings_count": 0
   },
   "labels": [
     {
@@ -581,7 +581,8 @@
         595587
       ],
       "cover": "https://assets-v2.circle.so/uza5r7x3l4yef8d91mm7womnq4j8",
-      "time": 595581
+      "time": 595581,
+      "type": 595577
     },
     {
       "id": 38770618,
@@ -648,6 +649,11 @@
       "week_start": "2026-12-14",
       "am": 38771232,
       "pm": 38771458
+    },
+    {
+      "week_start": "2026-12-21",
+      "am": 38788490,
+      "pm": 38783302
     }
   ],
   "top_picks": [
@@ -2436,6 +2442,7 @@
         612721,
         612722
       ],
+      "cover": "https://assets-v2.circle.so/1knqv59bjc8jkrsmoe55vcu89y2p",
       "outcome": "A new belief about yourself as a creative, and one small way to practise living it this week."
     },
     {
@@ -2445,6 +2452,7 @@
       "rows": [
         612722
       ],
+      "cover": "https://assets-v2.circle.so/gc06zu2andohsfo0zatkjdqvr3mn",
       "outcome": "A structured way to see your thinking on the page, separate what's yours from what you've absorbed, and write from your own perspective."
     },
     {
@@ -2454,6 +2462,7 @@
       "rows": [
         612722
       ],
+      "cover": "https://assets-v2.circle.so/q5hpdmnwa0do8ynkuc7z0se4xw6r",
       "outcome": "A boring moment from your week, written like the opening of a novel, and the sensory tools to make any ordinary scene feel like it matters."
     },
     {
@@ -2463,6 +2472,7 @@
       "rows": [
         612722
       ],
+      "cover": "https://assets-v2.circle.so/70qznvdonnuk3oghvxk9k9618gda",
       "outcome": "A ridiculous, straight-faced writing game that gets you out of your head and back to your weirdest voice."
     },
     {
@@ -2472,6 +2482,7 @@
       "rows": [
         612722
       ],
+      "cover": "https://assets-v2.circle.so/va4jxhwtuxt83d9h92itt4j0h4fm",
       "outcome": "The difference between having ideas and having your own, and where yours have been hiding."
     },
     {
@@ -2481,6 +2492,7 @@
       "rows": [
         612722
       ],
+      "cover": "https://assets-v2.circle.so/2gbwej4sftw5r9fnclylqotc9kgl",
       "outcome": "A daily writing practice that protects your writing from you, by keeping the writer, the editor and the critic out of the same room."
     },
     {
@@ -2490,6 +2502,7 @@
       "rows": [
         612721
       ],
+      "cover": "https://assets-v2.circle.so/au5n2snsq29m90lu0uwkej5wkkw9",
       "outcome": "You’ll have the tools to become the body that can hold what you're calling in!"
     },
     {
@@ -2499,6 +2512,7 @@
       "rows": [
         612721
       ],
+      "cover": "https://assets-v2.circle.so/txe4ez8udhi9dy2xowhibk4vn0ea",
       "outcome": "A name for the inner voice editing you out of your best work, and a better job to give it."
     },
     {
@@ -2508,6 +2522,7 @@
       "rows": [
         612721
       ],
+      "cover": "https://assets-v2.circle.so/mp2kt4grhc6fwj55gimhldbxq84n",
       "outcome": "How scrolling hijacks your imagination, and somatic practices to wake up the brain systems behind original thinking."
     },
     {
@@ -2517,6 +2532,7 @@
       "rows": [
         612721
       ],
+      "cover": "https://assets-v2.circle.so/k2a9u7tqdnda5qsl180jt5u2tj9y",
       "outcome": "You’ll learn how to use the Somatic Experiencing principles of Integration and Containment in your practice."
     },
     {
@@ -2526,6 +2542,7 @@
       "rows": [
         612723
       ],
+      "cover": "https://assets-v2.circle.so/fl96qpgseoc7aic9ydy1g7p9khur",
       "outcome": "You’ll answer the questions: How do we create work that really matters? That has the power to make the future better?"
     }
   ],
@@ -2543,7 +2560,7 @@
       "id": 2957305,
       "title": "Writing Your Future",
       "url": "https://community.creativeliving.world/c/writing-your-future",
-      "cover": "https://assets-v2.circle.so/4u699myql921t6emyb8oaqazfuv9",
+      "cover": "https://assets-v2.circle.so/0vaqxapfvgglmm74rbjzgr55edco",
       "weeks": 2,
       "minutes_per_day": 20,
       "outcome": "A week of writing the future you actually want, not a vision board, and a creative commitment to hold yourself to."
@@ -2570,7 +2587,7 @@
       "id": 2957184,
       "title": "Say The Damn Thing",
       "url": "https://community.creativeliving.world/c/say-the-damn-thing",
-      "cover": "https://assets-v2.circle.so/orinh5w2kbnvgwvxczn2jxiq13gx",
+      "cover": "https://assets-v2.circle.so/zzxmo6wgkxfpdu368wuqyl6m2qcl",
       "weeks": 2,
       "minutes_per_day": 20,
       "outcome": "The nerve to say what you actually mean, and a body that lets your ideas take up space."
