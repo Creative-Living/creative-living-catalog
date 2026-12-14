@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T12:27:02.388Z",
+    "generated_at": "2026-12-14T12:36:17.197Z",
     "build_version": "sync 53256c3",
     "community": "community.creativeliving.world",
-    "warnings_count": 2
+    "warnings_count": 0
   },
   "labels": [
     {
@@ -2561,6 +2561,8 @@
       "title": "The Architecture of Depth",
       "url": "https://community.creativeliving.world/c/the-architecture-of-depth",
       "cover": "https://assets-v2.circle.so/bv61w5osmi2l5530ph2rm2sb7pry",
+      "weeks": 1,
+      "minutes_per_day": 60,
       "outcome": "The world doesn’t need another regurgitated think‑piece, green‑screen hot take, or AI‑generated caption."
     },
     {
