@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "generated_at": "2026-12-18T18:02:03.806Z",
+    "build_version": "sync 4e8cfda",
+    "community": "community.creativeliving.world",
+    "warnings_count": 0
+  },
+  "challenge": {
+    "id": 2991527,
+    "title": "Dummy",
+    "url": "https://community.creativeliving.world/c/dummy-c7130d",
+    "month": "[Test]",
+    "weeks": [
+      {
+        "id": 1306098,
+        "name": "Week 1",
+        "release_at": "2026-12-17T18:02:03.806Z",
+        "release_day": "2026-12-17",
+        "practices": [
+          {
+            "id": 5083798,
+            "title": "Dummy Post 1",
+            "url": "https://community.creativeliving.world/c/dummy-c7130d/sections/1306098/lessons/5083798",
+            "thumb": "https://app.circle.so/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCSTFCa1EwPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--a1f6dfb8d4cc98c007066d01c30f31a775670cf4/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDRG9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2RkhKbGMybDZaVjkwYjE5c2FXMXBkRnNIYVFMUUFqQTZDbk5oZG1WeWV3WTZDbk4wY21sd1ZBPT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--ebbce9761adba504ff225d466747d186abb4546e/DTS_MICRO_Mouthwash_Studios_Photos_ID4056%20(1).jpg"
+          },
+          {
+            "id": 5083813,
+            "title": "Dummy Post 2",
+            "url": "https://community.creativeliving.world/c/dummy-c7130d/sections/1306098/lessons/5083813",
+            "thumb": "https://app.circle.so/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCRGRDa1EwPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--0882a64343e30d9252e048a1c5dffa9d9889d18f/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDRG9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2RkhKbGMybDZaVjkwYjE5c2FXMXBkRnNIYVFMUUFqQTZDbk5oZG1WeWV3WTZDbk4wY21sd1ZBPT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--ebbce9761adba504ff225d466747d186abb4546e/DTS_IN_FOCUS_Daniel_Faro%CC%80_Photos_ID4986.jpg"
+          }
+        ]
+      },
+      {
+        "id": 1306111,
+        "name": "Week 2",
+        "release_at": "2026-12-24T18:02:03.806Z",
+        "release_day": "2026-12-24",
+        "practices": [
+          {
+            "id": 5083824,
+            "title": "Dummy Post 3",
+            "url": "https://community.creativeliving.world/c/dummy-c7130d/sections/1306111/lessons/5083824",
+            "thumb": "https://app.circle.so/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCRWxEa1EwPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--bfb24ec43e09e9c00b2d97aab82866551deaec29/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDRG9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2RkhKbGMybDZaVjkwYjE5c2FXMXBkRnNIYVFMUUFqQTZDbk5oZG1WeWV3WTZDbk4wY21sd1ZBPT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--ebbce9761adba504ff225d466747d186abb4546e/DTS_IN_FOCUS_Daniel_Faro%CC%80_Photos_ID4991.jpg"
+          },
+          {
+            "id": 5083826,
+            "title": "Dummy Post 4",
+            "url": "https://community.creativeliving.world/c/dummy-c7130d/sections/1306111/lessons/5083826",
+            "thumb": "https://app.circle.so/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCS3hEa1EwPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--2abb09b845a57962d62ba5701a49305f78ab26b1/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDRG9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2RkhKbGMybDZaVjkwYjE5c2FXMXBkRnNIYVFMUUFqQTZDbk5oZG1WeWV3WTZDbk4wY21sd1ZBPT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--ebbce9761adba504ff225d466747d186abb4546e/DTS_AURA_Fanette_Guilloud_Photos_ID12969.jpg"
+          }
+        ]
+      }
+    ],
+    "before_message": "[Test course: made-up release dates, one week apart]"
+  }
+}
