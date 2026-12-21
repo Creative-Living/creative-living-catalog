@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T12:15:15.562Z",
+    "generated_at": "2026-12-21T15:18:59.591Z",
     "build_version": "sync 53256c3",
     "community": "community.creativeliving.world",
     "warnings_count": 0
@@ -636,11 +636,6 @@
   ],
   "weekly_picks": [
     {
-      "week_start": "2026-12-07",
-      "am": 38770073,
-      "pm": 38769530
-    },
-    {
       "week_start": "2026-12-14",
       "am": 38771232,
       "pm": 38771458
@@ -654,6 +649,11 @@
       "week_start": "2026-12-28",
       "am": 38772024,
       "pm": 38786767
+    },
+    {
+      "week_start": "2027-01-04",
+      "am": 38784503,
+      "pm": 38783852
     }
   ],
   "top_picks": [
