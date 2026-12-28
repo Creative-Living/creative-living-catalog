@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T13:15:21.601Z",
+    "generated_at": "2026-12-28T16:38:36.572Z",
     "build_version": "sync 53256c3",
     "community": "community.creativeliving.world",
-    "warnings_count": 0
+    "warnings_count": 1
   },
   "labels": [
     {
@@ -635,11 +635,6 @@
     }
   ],
   "weekly_picks": [
-    {
-      "week_start": "2026-12-14",
-      "am": 38771232,
-      "pm": 38771458
-    },
     {
       "week_start": "2026-12-21",
       "am": 38788490,
